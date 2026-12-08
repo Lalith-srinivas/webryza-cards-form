@@ -276,41 +276,41 @@ export default function StepPayment() {
                 </div>
 
                 {/* Direct Pay by UPI App Button */}
-                <div className="space-y-3 pt-1">
+                <div className="space-y-3 pt-2">
                   <button
                     type="button"
                     onClick={handlePayViaIntent}
-                    className="group relative w-full overflow-hidden rounded-2xl bg-gradient-to-r from-[#DFB743] via-[#C59926] to-[#9E7310] p-[2px] shadow-[0_8px_25px_rgba(212,175,55,0.35)] hover:shadow-[0_12px_32px_rgba(212,175,55,0.55)] transition-all duration-300 hover:scale-[1.01] active:scale-[0.99] cursor-pointer"
+                    className="group relative w-full overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-500 via-green-500 to-emerald-600 border border-emerald-300/70 animate-float-green active:scale-[0.98] transition-all duration-300 cursor-pointer"
                   >
-                    {/* Animated Shimmer Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out pointer-events-none" />
+                    {/* Continuous Subtle Shimmer Overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent animate-shimmer pointer-events-none" />
 
-                    <div className="relative flex items-center justify-between px-4 sm:px-5 py-3.5 sm:py-4 rounded-[14px] bg-gradient-to-r from-[#21170F]/95 via-[#2C1F14]/95 to-[#1A120B]/95 group-hover:from-[#2A1E14]/90 group-hover:to-[#22170E]/90 transition-colors">
+                    <div className="relative flex items-center justify-between px-4 sm:px-5 py-3.5 sm:py-4">
                       {/* Left Icon Badge */}
                       <div className="flex items-center space-x-3.5">
-                        <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#F5D77F] to-[#C59926] text-[#251A0A] flex items-center justify-center shadow-md shadow-[#C59926]/30 group-hover:scale-105 transition-transform shrink-0">
-                          <Smartphone size={22} className="stroke-[2.2]" />
+                        <div className="w-11 h-11 rounded-xl bg-white text-emerald-700 flex items-center justify-center shadow-lg shadow-emerald-950/25 group-hover:scale-105 transition-transform shrink-0">
+                          <Smartphone size={22} className="stroke-[2.3]" />
                         </div>
                         <div className="text-left">
                           <div className="flex items-center space-x-2">
-                            <span className="font-bold text-sm sm:text-base text-white tracking-wide">
+                            <span className="font-extrabold text-sm sm:text-base text-white tracking-wide drop-shadow-xs">
                               PAY {formatINR(amountToPay)} VIA UPI
                             </span>
-                            <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-[#D4AF37] text-[#1B1309] shadow-xs">
+                            <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white text-emerald-800 shadow-xs">
                               Instant
                             </span>
                           </div>
-                          <p className="text-[11px] text-[#EEDEB3]/80 mt-0.5 font-medium">
+                          <p className="text-[11px] text-emerald-50/95 mt-0.5 font-medium">
                             Tap to open Google Pay, PhonePe, Paytm, or CRED
                           </p>
                         </div>
                       </div>
 
                       {/* Right Arrow */}
-                      <div className="flex items-center space-x-1 pl-2 text-[#F3E5AB] group-hover:text-white shrink-0">
+                      <div className="flex items-center space-x-1.5 pl-2 text-white shrink-0">
                         <span className="text-xs font-bold hidden md:inline">Pay Now</span>
-                        <div className="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[#D4AF37] group-hover:text-[#1B1309] transition-all">
-                          <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
+                        <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center group-hover:bg-white group-hover:text-emerald-700 transition-all shadow-xs">
+                          <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" />
                         </div>
                       </div>
                     </div>
